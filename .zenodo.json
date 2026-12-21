@@ -1,0 +1,47 @@
+{
+  "title": "ReproRehab Bootcamp Archive (2022-2024)",
+  "description": "Deduplicated archive of shared, pod-independent ReproRehab Bootcamp modules originally distributed across the 2022, 2023, and 2024 cohorts, covering Intro Python, MATLAB, R, Machine Learning, Data Management, Open Datasets, and supporting reading lists.",
+  "upload_type": "lesson",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Liew, Sook-Lei"
+    },
+    {
+      "name": "Finley, James M."
+    },
+    {
+      "name": "Lohse, Keith"
+    },
+    {
+      "name": "Kennedy, David"
+    },
+    {
+      "name": "Poline, Jean-Baptiste"
+    },
+    {
+      "name": "Hooyman, Andrew"
+    },
+    {
+      "name": "Tulimieri, Duncan T."
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "reprorehab"
+    }
+  ],
+  "keywords": [
+    "ReproRehab",
+    "rehabilitation science",
+    "reproducible research",
+    "open educational resources",
+    "Python",
+    "MATLAB",
+    "R",
+    "machine learning",
+    "NIH R25HD105583"
+  ],
+  "notes": "Curated and archived by Duncan T. Tulimieri. Supported by the National Institutes of Health (NIH) NICHD/NCMRR award R25HD105583 (2022-2027)."
+}

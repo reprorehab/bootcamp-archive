@@ -1,5 +1,7 @@
 # ReproRehab Bootcamp Archive (2022–2024)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25508211.svg)](https://doi.org/10.5281/zenodo.25508211)
+
 > **Legacy Reference Archive:** This repository preserves the shared, pod-independent Bootcamp modules originally distributed across the `2022`, `2023`, and `2024` ReproRehab cohorts. For active pods and current cohort materials, visit the **[ReproRehab Portal](https://reprorehab.github.io/)**.
 
 ---
@@ -16,6 +18,12 @@
 | **Week 3: Open Datasets** | Data sharing slides | [`week3-open-datasets/`](week3-open-datasets/) |
 | **Helpful Resources** | R practice exercises (Andrew Hooyman) and R data cleaning & merging example | [`helpful-resources/`](helpful-resources/) |
 | **Lecture Reading List** | Supporting papers, tutorials, and reproducibility references | [`Resources.md`](Resources.md) |
+
+---
+
+## Citation
+
+If you use materials from this archive, please cite it via Zenodo ([10.5281/zenodo.25508211](https://doi.org/10.5281/zenodo.25508211)) or see [`CITATION.cff`](CITATION.cff).
 
 ---
 

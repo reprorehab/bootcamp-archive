@@ -10,7 +10,7 @@
 
 | Module / Resource | Description | Link |
 | :--- | :--- | :--- |
-| **Intro Python** | Introductory Python tutorials and exercises (Weeks 1–2) | [`intro-python/`](intro-python/README.md) |
+| **Intro Python** | Introductory Python tutorials and browser-runnable Google Colab notebooks (Weeks 1–2) | [`intro-python/`](intro-python/README.md) |
 | **MATLAB** | Reproducible joint-angle analysis pipeline, adaptation simulation, and completed scripts | [`matlab/`](matlab/README.md) |
 | **R** | EEG data merging and wrangling scripts with sample data | [`r/`](r/README.md) |
 | **Machine Learning** | Curated ML video lectures, slides, and tutorials | [`machine-learning/`](machine-learning/README.md) |
